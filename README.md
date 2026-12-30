@@ -18,7 +18,7 @@ weathercli "São Paulo" --days 3
 ## Contribuições em código aberto
 
 - **CircuitGen** — Adicionei um link de download à navegação do Playground e um link direto para o código-fonte na página de download. [PR #103 incorporado](https://github.com/ishaan-kumar0/circuitgen/pull/103)
-- **Tapflow** — Confirmei que o texto colado pelo Firefox no macOS chega ao simulador iOS via Tapflow e propus uma atualização na documentação. [Relato do teste](https://github.com/jo-duchan/tapflow/issues/430#issuecomment-8226906135) · [PR #1613](https://github.com/jo-duchan/tapflow/pull/1613)
+- **Tapflow** — Confirmei que é possível colar texto do Firefox no macOS em um app no simulador de iOS. Com base no meu [relato do teste](https://github.com/jo-duchan/tapflow/issues/430#issuecomment-8226906135), o mantenedor [encerrou a issue #430](https://github.com/jo-duchan/tapflow/issues/430#issuecomment-8230293028).
 
 </details>
 
@@ -35,4 +35,4 @@ weathercli "São Paulo" --days 3
 ## Open source contributions
 
 - **CircuitGen** — Added a download link to the Playground navigation and a direct link to the source code on the download page. [Merged PR #103](https://github.com/ishaan-kumar0/circuitgen/pull/103)
-- **Tapflow** — Verified that text pasted from Firefox on macOS reaches an iOS simulator through Tapflow and submitted a documentation update. [Test report](https://github.com/jo-duchan/tapflow/issues/430#issuecomment-8226906135) · [PR #1613](https://github.com/jo-duchan/tapflow/pull/1613)
+- **Tapflow** — Verified that users can paste text from Firefox on macOS into an app running in the iOS Simulator. The maintainer [closed issue #430](https://github.com/jo-duchan/tapflow/issues/430#issuecomment-8230293028) based on my [test report](https://github.com/jo-duchan/tapflow/issues/430#issuecomment-8226906135).
