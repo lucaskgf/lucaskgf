@@ -19,6 +19,7 @@ weathercli "São Paulo" --days 3
 
 - **CircuitGen** — Adicionei um link de download à navegação do Playground e um link direto para o código-fonte na página de download. [PR #103 incorporado](https://github.com/ishaan-kumar0/circuitgen/pull/103)
 - **CircuitGen** — Adicionei à documentação um seletor com cinco idiomas, que mantém o leitor na mesma página ao trocar, e preparei a estrutura para as traduções. [PR #107 incorporado](https://github.com/ishaan-kumar0/circuitgen/pull/107)
+- **CircuitGen** — Traduzi para o português do Brasil seis páginas da documentação, incluindo instalação, linha de comando e API Python. [PR #117 incorporado](https://github.com/ishaan-kumar0/circuitgen/pull/117)
 - **Tapflow** — Confirmei que é possível colar texto do Firefox no macOS em um app no simulador de iOS. Com base no meu [relato do teste](https://github.com/jo-duchan/tapflow/issues/430#issuecomment-8226906135), o mantenedor [encerrou a issue #430](https://github.com/jo-duchan/tapflow/issues/430#issuecomment-8230293028).
 
 </details>
@@ -37,4 +38,5 @@ weathercli "São Paulo" --days 3
 
 - **CircuitGen** — Added a download link to the Playground navigation and a direct link to the source code on the download page. [Merged PR #103](https://github.com/ishaan-kumar0/circuitgen/pull/103)
 - **CircuitGen** — Added a five-language selector to the documentation that keeps readers on the same page when they switch, and set up the structure for translations. [Merged PR #107](https://github.com/ishaan-kumar0/circuitgen/pull/107)
+- **CircuitGen** — Translated six documentation pages into Brazilian Portuguese, including installation, the command line, and the Python API. [Merged PR #117](https://github.com/ishaan-kumar0/circuitgen/pull/117)
 - **Tapflow** — Verified that users can paste text from Firefox on macOS into an app running in the iOS Simulator. The maintainer [closed issue #430](https://github.com/jo-duchan/tapflow/issues/430#issuecomment-8230293028) based on my [test report](https://github.com/jo-duchan/tapflow/issues/430#issuecomment-8226906135).
